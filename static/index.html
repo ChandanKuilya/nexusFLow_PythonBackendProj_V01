@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Advanced Project</title>
+    <!-- Link to our new stylesheet -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="form-card">
+            <h1>Register New User</h1>
+            <p>Enter your details to register for the service.</p>
+            
+            <!-- Registration Form -->
+            <form id="register-form">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="submit-btn">Register</button>
+            </form>
+            
+            <!-- Message area for success or error -->
+            <div id="message-area" class="message-box" aria-live="polite"></div>
+        </div>
+    </main>
+    
+    <!-- Link to our new JavaScript file -->
+    <!-- 'defer' ensures it runs after the HTML is parsed -->
+    <script src="/static/script.js" defer></script>
+</body>
+</html>
